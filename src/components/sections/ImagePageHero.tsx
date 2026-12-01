@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import type { MediaItem } from "@/data/mediaConfig";
 
 type ImagePageHeroProps = {
@@ -7,9 +9,13 @@ type ImagePageHeroProps = {
   description: string;
   image: MediaItem;
   imagePosition?: string;
+  cta?: {
+    label: string;
+    href: string;
+  };
 };
 
-export function ImagePageHero({ eyebrow, title, description, image, imagePosition = "center center" }: ImagePageHeroProps) {
+export function ImagePageHero({ eyebrow, title, description, image, imagePosition = "center center", cta }: ImagePageHeroProps) {
   return (
     <section className="relative isolate min-h-[76svh] overflow-hidden bg-deepblue text-white md:min-h-[calc(100svh_-_76px)]">
       <Image
@@ -28,6 +34,15 @@ export function ImagePageHero({ eyebrow, title, description, image, imagePositio
           <p className="text-sm font-black uppercase text-electric">{eyebrow}</p>
           <h1 className="mt-4 break-words text-[2rem] font-black leading-tight sm:text-5xl lg:text-7xl">{title}</h1>
           <p className="mt-6 min-w-0 break-words text-lg leading-8 text-white/82 sm:text-xl lg:w-[min(66vw,780px)]">{description}</p>
+          {cta ? (
+            <Link
+              href={cta.href}
+              className="focus-ring mt-8 inline-flex min-h-12 items-center justify-center rounded-md bg-electric px-6 py-3 font-bold text-deepblue transition hover:bg-white"
+            >
+              {cta.label}
+              <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
+            </Link>
+          ) : null}
         </div>
       </div>
     </section>

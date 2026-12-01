@@ -19,7 +19,7 @@ const contactDetails = {
   phone: "06 74 45 10 98",
   email: "contact@btpower-idf.fr",
   address: "2 avenue Louis Blériot, 95740 Frépillon",
-  hours: "Du lundi au vendredi — 7h30 à 17h00"
+  hours: "Du lundi au vendredi — 7h30 à 18h00"
 };
 
 const encodedAddress = encodeURIComponent(contactDetails.address);

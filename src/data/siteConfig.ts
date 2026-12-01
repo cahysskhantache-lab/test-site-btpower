@@ -2,14 +2,14 @@ export const siteConfig = {
   name: "BT IDF",
   tagline: "Conception et réalisation d'armoires électriques",
   description:
-    "BT IDF conçoit, fabrique et livre des armoires et coffrets électriques destinés aux installateurs et à leurs projets tertiaires, industriels, logement ou secteur public.",
+    "BT IDF conçoit, intègre, câble, contrôle et livre des armoires et coffrets électriques destinés aux installateurs et à leurs projets tertiaires, industriels ou secteur public. L’entreprise réalise également des interventions sur site selon les besoins techniques du projet.",
   url: "https://example.com",
   locale: "fr_FR",
   contact: {
     contactEmail: "contact@btpower-idf.fr",
     phone: "06 74 45 10 98",
     addressLines: ["2 avenue Louis Blériot", "95740 Frépillon"],
-    hours: ["Du lundi au vendredi — 7h30 à 17h00"],
+    hours: ["Du lundi au vendredi — 7h30 à 18h00"],
     formEndpoint: ""
   },
   social: {
@@ -39,7 +39,7 @@ export const siteConfig = {
   hero: {
     title: "Des tableaux électriques pensés pour vos projets.",
     subtitle:
-      "BT IDF conçoit, fabrique et livre des armoires et coffrets électriques adaptés aux projets tertiaires et industriels."
+      "BT IDF conçoit, intègre, câble, contrôle et livre des armoires et coffrets électriques adaptés aux projets tertiaires et industriels."
   },
   values: [
     {
@@ -75,11 +75,6 @@ export const siteConfig = {
         "Des solutions adaptées aux bâtiments professionnels et aux usages du quotidien."
     },
     {
-      title: "Logement",
-      description:
-        "Des configurations lisibles pour accompagner les besoins de distribution."
-    },
-    {
       title: "Secteur public",
       description:
         "Une approche structurée pour les équipements collectifs et bâtiments publics."
@@ -87,7 +82,7 @@ export const siteConfig = {
   ],
   company: {
     intro:
-      "BT IDF conçoit, fabrique et livre des armoires et coffrets électriques pour accompagner les installateurs et leurs projets tertiaires, industriels, logement ou secteur public avec une approche concrète, humaine et technique.",
+      "BT IDF conçoit, intègre, câble, contrôle et livre des armoires et coffrets électriques pour accompagner les installateurs et leurs projets tertiaires, industriels ou secteur public avec une approche concrète, humaine et technique.",
     mission:
       "Apporter des solutions de distribution électrique claires, adaptées et réalisées avec soin.",
     commitments: [

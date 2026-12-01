@@ -20,7 +20,7 @@ export default function SolutionsPage() {
       <ImagePageHero
         eyebrow="Nos solutions"
         title="Des armoires et coffrets électriques adaptés à vos projets"
-        description="BT IDF conçoit, fabrique et livre des équipements électriques adaptés aux besoins des projets tertiaires et industriels, en tenant compte des contraintes techniques et de l'environnement d'implantation."
+        description="BT IDF conçoit, intègre, câble, contrôle et livre des équipements électriques adaptés aux besoins des projets tertiaires et industriels, en tenant compte des contraintes techniques et de l’environnement d’implantation."
         image={mediaConfig.solutionsHeader}
         imagePosition="center center"
       />
@@ -78,6 +78,42 @@ export default function SolutionsPage() {
               </p>
             </div>
           </div>
+
+          <div className="mt-6 rounded-lg border border-electric/25 bg-white p-6 shadow-sm sm:p-8">
+            <p className="text-sm font-black uppercase text-deepblue">Capacité TGBT</p>
+            <p className="mt-3 max-w-3xl text-lg leading-8 text-muted">
+              Les solutions réalisées par BT IDF couvrent également des TGBT de forte puissance, jusqu’à 4000 A.
+            </p>
+          </div>
+
+          <Link
+            href="/tgbt"
+            className="focus-ring mt-6 grid overflow-hidden rounded-lg border border-line bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-electric hover:shadow-soft lg:grid-cols-[0.82fr_1.18fr] lg:items-stretch"
+          >
+            <div className="relative min-h-[280px] bg-paper">
+              <Image
+                src={mediaConfig.solutionCards[0].path}
+                alt={mediaConfig.solutionCards[0].alt}
+                fill
+                sizes="(min-width: 1024px) 38vw, 100vw"
+                className="object-cover"
+                style={{ objectPosition: "center center" }}
+              />
+            </div>
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
+              <p className="text-sm font-black uppercase text-deepblue">Expertise dédiée</p>
+              <h2 className="mt-3 text-3xl font-black leading-tight text-deepblue">
+                TGBT : étude et réalisation
+              </h2>
+              <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
+                Une page dédiée aux tableaux généraux basse tension, aux niveaux de séparation, à l’indice de service et à la mise à disposition du tableau.
+              </p>
+              <span className="mt-6 inline-flex items-center font-bold text-deepblue">
+                Découvrir l’expertise TGBT
+                <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
+              </span>
+            </div>
+          </Link>
         </div>
       </section>
 

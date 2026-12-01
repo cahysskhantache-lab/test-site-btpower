@@ -1,4 +1,4 @@
-import { ArrowRight, Award, Building2, Factory, Home, Landmark, PlayCircle } from "lucide-react";
+import { ArrowRight, Award, Building2, Factory, Landmark, PlayCircle } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { CTASection } from "@/components/sections/CTASection";
@@ -7,7 +7,7 @@ import { mediaConfig } from "@/data/mediaConfig";
 import { homeMethodSteps } from "@/data/method";
 import { siteConfig } from "@/data/siteConfig";
 
-const sectorIcons = [Factory, Building2, Home, Landmark];
+const sectorIcons = [Factory, Building2, Landmark];
 
 const differentiators = [
   {
@@ -29,6 +29,11 @@ const differentiators = [
     title: "Un accompagnement de proximité",
     description:
       "De l'étude initiale à la livraison, nos équipes restent disponibles pour échanger, conseiller et accompagner les clients tout au long de leur projet."
+  },
+  {
+    title: "Un approvisionnement maîtrisé",
+    description:
+      "L’intégralité de notre matériel est approvisionnée via le réseau officiel de distribution Schneider Electric."
   }
 ];
 
@@ -143,16 +148,20 @@ export default function HomePage() {
               BT IDF accompagne ses clients avec une approche à la fois technique, réactive et proche du terrain. Cette exigence se retrouve à chaque étape, de l'analyse du besoin jusqu'à la livraison.
             </p>
 
-            <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-electric/30 bg-white/[0.06] px-4 py-2 text-sm font-black uppercase text-white/86">
-              <Image
-                src={mediaConfig.logos.mark.path}
-                alt=""
-                width={16}
-                height={16}
-                aria-hidden="true"
-                className="h-3.5 w-3.5"
-              />
-              Entreprise 100 % française
+            <div className="mt-6 flex flex-wrap gap-3">
+              {["Entreprise 100 % française", "Certifié NF"].map((label) => (
+                <span key={label} className="inline-flex items-center gap-2 rounded-full border border-electric/30 bg-white/[0.06] px-4 py-2 text-sm font-black uppercase text-white/86">
+                  <Image
+                    src={mediaConfig.logos.mark.path}
+                    alt=""
+                    width={16}
+                    height={16}
+                    aria-hidden="true"
+                    className="h-3.5 w-3.5"
+                  />
+                  {label}
+                </span>
+              ))}
             </div>
 
             <div className="mt-10 grid gap-7">
@@ -226,10 +235,10 @@ export default function HomePage() {
           <SectionHeader
             eyebrow="Secteurs"
             title="Des contextes de projet identifiés"
-            description="BT IDF étudie des équipements électriques adaptés aux environnements tertiaires, industriels, résidentiels collectifs ou publics."
+            description="BT IDF étudie des équipements électriques adaptés aux environnements tertiaires, industriels ou publics."
             inverted
           />
-          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {siteConfig.sectors.map((sector, index) => {
               const Icon = sectorIcons[index] ?? Factory;
               return (

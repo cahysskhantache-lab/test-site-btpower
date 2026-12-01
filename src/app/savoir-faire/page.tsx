@@ -19,7 +19,7 @@ export default function KnowHowPage() {
       <ImagePageHero
         eyebrow="Notre savoir-faire"
         title="De l'analyse technique aux essais finaux"
-        description="BT IDF mobilise son expertise technique et son savoir-faire d'atelier pour concevoir, préparer, câbler et finaliser des équipements adaptés à chaque projet."
+        description="BT IDF mobilise son expertise technique et son savoir-faire d’atelier pour intégrer, câbler, paramétrer et contrôler des équipements adaptés à chaque projet."
         image={mediaConfig.knowHow.production[2]}
         imagePosition="center center"
       />
@@ -62,6 +62,21 @@ export default function KnowHowPage() {
           <p className="mt-6 max-w-3xl text-lg leading-8 text-muted">
             Après validation de l'offre, les composants nécessaires sont préparés avant le lancement de la production. Les équipes réalisent ensuite chaque étape de fabrication avec précision, jusqu'aux essais finaux.
           </p>
+
+          <div className="mt-8 grid gap-4 lg:grid-cols-2">
+            <div className="rounded-lg border border-line bg-white p-6 shadow-sm">
+              <h3 className="text-xl font-black text-deepblue">Paramétrage atelier et intégration GTB</h3>
+              <p className="mt-4 leading-8 text-muted">
+                BT IDF assure en atelier le paramétrage des solutions de comptage, de mesure et de l’ensemble des modules GTB afin de garantir la fiabilité et la bonne intégration des armoires.
+              </p>
+            </div>
+            <div className="rounded-lg border border-line bg-white p-6 shadow-sm">
+              <h3 className="text-xl font-black text-deepblue">Essais conformes aux normes des tableaux</h3>
+              <p className="mt-4 leading-8 text-muted">
+                Nos essais sont réalisés conformément aux exigences applicables aux tableaux électriques selon les normes NF C 61439-1 et NF C 61439-2.
+              </p>
+            </div>
+          </div>
 
           <div className="mt-12 grid gap-8">
             {knowHowContent.productionSteps.map((step, index) => {

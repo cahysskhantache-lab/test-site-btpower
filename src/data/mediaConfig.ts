@@ -177,14 +177,14 @@ export const mediaConfig = {
       },
       {
         id: "know-how-cabling",
-        path: "/images/Cablage.jpeg",
+        path: "/images/Photos%20de%20cablage/DSC03444.jpg",
         type: "image",
-        alt: "Câblage d'une armoire électrique en atelier",
+        alt: "Détail de câblage d'une armoire électrique en atelier",
         usage: "Savoir-faire - câblage",
         source: "real",
         publishApproved: false,
-        width: 1200,
-        height: 1600
+        width: 1365,
+        height: 2048
       },
       {
         id: "know-how-finishing",
@@ -373,6 +373,17 @@ export const mediaConfig = {
       publishApproved: false,
       width: 1254,
       height: 1254
+    },
+    schneiderPremierPlus: {
+      id: "schneider-tableautier-premier-plus",
+      path: "/images/schneider-tableautier-premier-plus.png",
+      type: "image",
+      alt: "Plaque Schneider Electric Alpes Tableautier Premier + mars 2026",
+      usage: "Page entreprise - reconnaissance Schneider Electric Tableautier Premier +",
+      source: "real",
+      publishApproved: true,
+      width: 1536,
+      height: 1024
     }
   },
   gallery: [
@@ -465,15 +476,6 @@ export const mediaConfig = {
       path: "/images/project-tertiaire.svg",
       type: "image",
       alt: "Pictogramme abstrait tertiaire",
-      usage: "Illustration abstraite uniquement",
-      source: "illustration",
-      publishApproved: false
-    },
-    {
-      id: "sector-logement-icon",
-      path: "/images/project-logement.svg",
-      type: "image",
-      alt: "Pictogramme abstrait logement",
       usage: "Illustration abstraite uniquement",
       source: "illustration",
       publishApproved: false

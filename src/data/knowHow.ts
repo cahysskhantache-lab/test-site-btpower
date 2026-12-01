@@ -21,7 +21,7 @@ export const knowHowContent = {
     {
       title: "Câblage",
       description:
-        "Le câblage est réalisé avec précision par les équipes de BT IDF, dans le respect des exigences techniques du projet.",
+        "Le câblage est réalisé avec précision par les équipes de BT IDF, dans le respect des exigences techniques du projet. BT IDF assure également en atelier le paramétrage des solutions de comptage, de mesure et des modules GTB afin de garantir la fiabilité et la bonne intégration des armoires.",
       imagePosition: "center center",
       featured: true
     },
@@ -34,7 +34,7 @@ export const knowHowContent = {
     {
       title: "Essais et contrôle",
       description:
-        "Des essais et vérifications sont réalisés afin de s'assurer du bon fonctionnement et de la conformité de l'équipement avant sa livraison.",
+        "Des essais et vérifications sont réalisés afin de s’assurer du bon fonctionnement et de la conformité de l’équipement avant sa livraison. Nos essais sont réalisés conformément aux exigences applicables aux tableaux électriques selon les normes NF C 61439-1 et NF C 61439-2.",
       imagePosition: "center center"
     }
   ]
