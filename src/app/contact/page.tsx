@@ -4,6 +4,7 @@ import { ArrowRight, Clock, FileText, HelpCircle, Linkedin, Mail, MapPin, Phone,
 import Image from "next/image";
 import Link from "next/link";
 import { ContactForm } from "@/components/sections/ContactForm";
+import { CopyEmailButton } from "@/components/sections/CopyEmailButton";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { contactFaqItems } from "@/data/faq";
 import { mediaConfig } from "@/data/mediaConfig";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 
 const contactDetails = {
   phone: "06 74 45 10 98",
-  email: "contact@btpower-idf.fr",
+  email: siteConfig.contact.contactEmail,
   address: "2 avenue Louis Blériot, 95740 Frépillon",
   hours: "Du lundi au vendredi — 7h30 à 18h00"
 };
@@ -145,6 +146,7 @@ export default function ContactPage() {
                   <a className="focus-ring rounded-md text-white hover:text-electric" href={emailHref}>
                     {contactDetails.email}
                   </a>
+                  <CopyEmailButton email={contactDetails.email} />
                 </ContactLine>
                 <ContactLine icon={MapPin} title="Adresse">
                   <span>{contactDetails.address}</span>

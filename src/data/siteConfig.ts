@@ -9,8 +9,7 @@ export const siteConfig = {
     contactEmail: "contact@btpower-idf.fr",
     phone: "06 74 45 10 98",
     addressLines: ["2 avenue Louis Blériot", "95740 Frépillon"],
-    hours: ["Du lundi au vendredi — 7h30 à 18h00"],
-    formEndpoint: ""
+    hours: ["Du lundi au vendredi — 7h30 à 18h00"]
   },
   social: {
     linkedinUrl: "https://fr.linkedin.com/in/soci%C3%A9t%C3%A9-bt-power-idf-6849a8213"

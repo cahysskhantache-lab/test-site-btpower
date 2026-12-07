@@ -149,7 +149,7 @@ export default function HomePage() {
             </p>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              {["Entreprise 100 % française", "Certifié NF"].map((label) => (
+              {["Entreprise 100 % française", "NF 61439-1/2"].map((label) => (
                 <span key={label} className="inline-flex items-center gap-2 rounded-full border border-electric/30 bg-white/[0.06] px-4 py-2 text-sm font-black uppercase text-white/86">
                   <Image
                     src={mediaConfig.logos.mark.path}

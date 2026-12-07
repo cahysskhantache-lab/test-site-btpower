@@ -65,7 +65,7 @@ Le vert officiel sert aux boutons, icônes et accents. Les petits textes sur fon
 - Nos solutions : contenus génériques, extensibles.
 - Notre savoir-faire : galerie légère de photos réelles sans nom de client ou chantier.
 - Notre méthode : quatre étapes illustrées par de vraies photos.
-- Contact : formulaire prêt à connecter plus tard.
+- Contact : formulaire de demande de devis avec envoi via Resend.
 
 La page publique "Nos réalisations" est volontairement absente tant que des projets, clients et autorisations ne sont pas validés.
 
@@ -73,14 +73,13 @@ La page publique "Nos réalisations" est volontairement absente tant que des pro
 
 Les coordonnées se modifient dans `src/data/siteConfig.ts`.
 
-```ts
-contactEmail: "s.medaric@btpower-idf.fr"
-phone: "06 74 45 10 98"
-addressLines: ["2 avenue Louis Blériot", "95740 Frépillon"]
-formEndpoint: ""
-```
+Le formulaire envoie les demandes à `POST /api/contact`. Pour activer l’envoi, renseigner les variables de `.env.example` dans `.env.local` ou dans l’environnement Vercel concerné.
 
-Pour brancher le formulaire, renseigner `formEndpoint` avec l'URL du service d'envoi.
+- `RESEND_API_KEY` contient une clé d’envoi Resend. Elle reste côté serveur.
+- `CONTACT_EMAIL_FROM` contient l’adresse expéditrice, sur un domaine vérifié dans Resend.
+- `CONTACT_EMAIL_TO` vaut `contact@btpower-idf.fr` pour recevoir les demandes de BT IDF.
+
+Le formulaire transmet l’adresse du prospect dans `Reply-To` et accepte jusqu’à 3 Mo de pièces jointes au total. Tester la réception dans la boîte avant la mise en production.
 
 ## Avant publication
 
