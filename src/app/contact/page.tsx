@@ -120,11 +120,12 @@ export default function ContactPage() {
             />
             <div className="relative">
               <Image
-                src={mediaConfig.logos.footer.path}
-                alt={mediaConfig.logos.footer.alt}
-                width={mediaConfig.logos.footer.width}
-                height={mediaConfig.logos.footer.height}
-                className="h-auto w-44"
+                src={mediaConfig.logos.primary.path}
+                alt={mediaConfig.logos.primary.alt}
+                width={mediaConfig.logos.primary.width}
+                height={mediaConfig.logos.primary.height}
+                sizes="224px"
+                className="h-auto w-[224px] max-w-full"
               />
               <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-electric/35 bg-electric/12 px-4 py-2 text-sm font-black uppercase text-electric">
                 <FileText aria-hidden="true" className="h-4 w-4" />

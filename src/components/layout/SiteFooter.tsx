@@ -21,13 +21,14 @@ export function SiteFooter() {
             aria-hidden="true"
             className="absolute -right-2 top-0 hidden h-24 w-auto opacity-10 sm:block"
           />
-          <Link href="/" className="focus-ring inline-flex rounded-md">
+          <Link href="/" className="focus-ring relative inline-flex max-w-full rounded-md">
             <Image
-              src={mediaConfig.logos.footer.path}
-              alt={mediaConfig.logos.footer.alt}
-              width={240}
-              height={60}
-              className="h-auto w-[210px]"
+              src={mediaConfig.logos.primary.path}
+              alt={mediaConfig.logos.primary.alt}
+              width={mediaConfig.logos.primary.width}
+              height={mediaConfig.logos.primary.height}
+              sizes="224px"
+              className="h-auto w-[224px] max-w-full"
             />
           </Link>
           <p className="mt-5 max-w-xl leading-7 text-white/70">{siteConfig.description}</p>

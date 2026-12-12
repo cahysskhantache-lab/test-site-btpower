@@ -18,47 +18,36 @@ export const mediaConfig = {
   logos: {
     primary: {
       id: "logo-primary",
-      path: "/images/Logo/bt-idf-logo-color-transparent.png",
+      path: "/images/Logo/logo-bt-idf.png",
       type: "logo",
-      alt: "Logo officiel BT IDF",
-      usage: "Header sur fond clair",
+      alt: "BT IDF",
+      usage: "En-tête, pied de page et page Contact",
       source: "real",
       publishApproved: true,
-      width: 1000,
-      height: 250
+      width: 3000,
+      height: 999
     },
-    footer: {
-      id: "logo-footer",
-      path: "/images/Logo/bt-idf-logo-white-transparent.png",
-      type: "logo",
-      alt: "Logo officiel BT IDF en blanc",
-      usage: "Footer et zones sombres",
-      source: "real",
-      publishApproved: true,
-      width: 1000,
-      height: 250
-    },
-    contact: {
+    favicon: {
       id: "site-favicon",
-      path: "/images/Logo/bt-idf-favicon-512.png",
+      path: "/images/Logo/bt-idf-favicon-32.png",
       type: "logo",
       alt: "Icône BT IDF",
       usage: "Favicon du site",
       source: "real",
       publishApproved: true,
-      width: 1254,
-      height: 1254
+      width: 32,
+      height: 32
     },
     mark: {
       id: "logo-mark",
-      path: "/images/Logo/bt-idf-mark-green-transparent.png",
+      path: "/images/Logo/bt-idf-symbol.png",
       type: "logo",
       alt: "Pictogramme éclair BT IDF",
       usage: "Marqueur graphique discret",
       source: "real",
       publishApproved: true,
-      width: 500,
-      height: 500
+      width: 192,
+      height: 192
     }
   },
   home: {

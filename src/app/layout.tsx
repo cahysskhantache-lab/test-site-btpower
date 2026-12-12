@@ -16,7 +16,11 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   icons: {
-    icon: mediaConfig.logos.contact.path
+    icon: {
+      url: mediaConfig.logos.favicon.path,
+      type: "image/png",
+      sizes: `${mediaConfig.logos.favicon.width}x${mediaConfig.logos.favicon.height}`
+    }
   },
   alternates: {
     canonical: absoluteUrl("/")
