@@ -18,7 +18,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-white/94 backdrop-blur">
       <div className="page-shell flex min-h-[76px] items-center justify-between gap-3 sm:gap-5">
-        <Link href="/" className="focus-ring flex min-w-0 items-center rounded-md" onClick={() => setOpen(false)}>
+        <Link href="/" className="focus-ring flex min-w-0 items-center rounded-md xl:shrink-0" onClick={() => setOpen(false)}>
           <Image
             src={mediaConfig.logos.primary.path}
             alt={mediaConfig.logos.primary.alt}
@@ -30,7 +30,7 @@ export function SiteHeader() {
           />
         </Link>
 
-        <nav aria-label="Navigation principale" className="hidden items-center gap-1 min-[1120px]:flex">
+        <nav aria-label="Navigation principale" className="hidden items-center gap-1 xl:flex">
           {siteConfig.navigation.map((item) => (
             <Link
               key={item.href}
@@ -45,7 +45,7 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 min-[1120px]:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           {hasEmail ? (
             <a
               href={`mailto:${siteConfig.contact.contactEmail}`}
@@ -69,7 +69,7 @@ export function SiteHeader() {
 
         <button
           type="button"
-          className="focus-ring flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line bg-white text-deepblue min-[1120px]:hidden"
+          className="focus-ring flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line bg-white text-deepblue xl:hidden"
           aria-expanded={open}
           aria-controls="menu-mobile"
           aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
@@ -80,7 +80,7 @@ export function SiteHeader() {
       </div>
 
       {open ? (
-        <div id="menu-mobile" className="border-t border-line bg-white min-[1120px]:hidden">
+        <div id="menu-mobile" className="border-t border-line bg-white xl:hidden">
           <nav aria-label="Navigation mobile" className="page-shell py-4">
             <div className="grid gap-2">
               {siteConfig.navigation.map((item) => (
