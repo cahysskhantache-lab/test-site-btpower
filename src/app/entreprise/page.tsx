@@ -25,17 +25,31 @@ const clientReferences: LogoReference[] = [
   { name: "Société du Grand Paris", logo: "/images/logos-clients/sgp.svg" },
   { name: "SNCF", logo: "/images/logos-clients/sncf.svg" },
   { name: "Thales", logo: "/images/logos-clients/thales.svg" },
-  { name: "AP-HP", logo: "/images/logos-clients/aphp.jpg", logoFrameClass: "h-16 max-w-[220px]" },
+  { name: "AP-HP", logo: "/images/logos-clients/aphp.webp" },
   { name: "Crédit Agricole", logo: "/images/logos-clients/credit-agricole.png" },
-  { name: "Unibail", logo: "/images/logos-clients/unibail.png" }
+  { name: "Unibail", logo: "/images/logos-clients/unibail.png" },
+  { name: "Transdev", logo: "/images/logos-clients/transdev.webp" },
+  { name: "LVMH", logo: "/images/logos-clients/lvmh.webp" },
+  { name: "Primark", logo: "/images/logos-clients/primark.webp" },
+  { name: "Digital Realty", logo: "/images/logos-clients/digital-realty.webp" },
+  { name: "Centre Georges Pompidou", logo: "/images/logos-clients/centre-pompidou.webp" }
+];
+
+const publicInstitutions = [
+  "Ministère des Armées",
+  "Ministère de l’Intérieur",
+  "Ministère de l’Économie et des Finances",
+  "Ministère de la Culture"
 ];
 
 const partnerReferences: LogoReference[] = [
-  { name: "Europe Express", logo: "/images/logos-partenaires/Europe-express.svg" },
-  { name: "Sonepar", logo: "/images/logos-partenaires/sonepar.svg" },
+  { name: "Europ’Express", logo: "/images/logos-partenaires/europ-express.webp", logoFrameClass: "h-12" },
+  { name: "Sonepar", logo: "/images/logos-partenaires/sonepar.webp" },
   { name: "Phoenix Contact", logo: "/images/logos-partenaires/phoenix-contact.png" },
   { name: "Rexel", logo: "/images/logos-partenaires/rexel.png" },
-  { name: "Schneider Electric", logo: "/images/logos-partenaires/schneider-electric.png" }
+  { name: "Schneider Electric", logo: "/images/logos-partenaires/schneider-electric.png" },
+  { name: "Tredelec", logo: "/images/logos-partenaires/tredelec.webp", logoFrameClass: "h-12" },
+  { name: "Socomec", logo: "/images/logos-partenaires/socomec.webp" }
 ];
 
 export default function CompanyPage() {
@@ -144,20 +158,31 @@ export default function CompanyPage() {
             title="Ils nous font confiance"
             description="BT IDF intervient sur des projets destinés à des acteurs majeurs, dans des environnements exigeants et à forts enjeux de continuité de service."
           />
-          <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
             {clientReferences.map((client) => (
-              <div key={client.name} className="flex min-h-28 items-center justify-center rounded-lg border border-line bg-white px-6 py-6 shadow-sm">
-                <div className={`relative w-full ${client.logoFrameClass ?? "h-12 max-w-[180px]"}`}>
+              <li key={client.name} className="flex min-h-24 items-center justify-center rounded-lg border border-line bg-white px-4 py-4 shadow-sm sm:min-h-28 sm:px-6">
+                <div className="relative h-12 w-full max-w-[180px]">
                   <Image
                     src={client.logo}
                     alt={`Logo ${client.name}`}
                     fill
-                    sizes="(min-width: 1024px) 180px, 42vw"
+                    sizes="(min-width: 640px) 180px, 40vw"
                     className="object-contain"
                   />
                 </div>
-              </div>
+              </li>
             ))}
+          </ul>
+
+          <div className="mt-6 rounded-lg border border-line bg-white p-5 shadow-sm sm:p-7">
+            <h3 className="text-xl font-black text-deepblue">Institutions publiques</h3>
+            <ul className="mt-4 grid gap-x-6 gap-y-3 border-t border-line pt-4 sm:grid-cols-2 lg:grid-cols-4">
+              {publicInstitutions.map((institution) => (
+                <li key={institution} className="border-l-2 border-electric pl-3 text-sm font-semibold leading-6 text-deepblue">
+                  {institution}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -170,10 +195,10 @@ export default function CompanyPage() {
               title="Nos partenaires"
               description="BT IDF s’appuie sur un réseau de partenaires et de distributeurs reconnus afin de garantir la fiabilité de ses approvisionnements et la qualité des solutions proposées."
             />
-            <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            <ul className="mt-8 grid grid-cols-2 gap-3">
               {partnerReferences.map((partner) => (
-                <div key={partner.name} className="flex min-h-20 items-center justify-center rounded-lg border border-line bg-white px-5 py-5 shadow-sm">
-                  <div className="relative h-9 w-full max-w-[170px]">
+                <li key={partner.name} className="flex min-h-24 items-center justify-center rounded-lg border border-line bg-white px-4 py-4 shadow-sm sm:px-5">
+                  <div className={`relative w-full max-w-[170px] ${partner.logoFrameClass ?? "h-9"}`}>
                     <Image
                       src={partner.logo}
                       alt={`Logo ${partner.name}`}
@@ -182,9 +207,9 @@ export default function CompanyPage() {
                       className="object-contain"
                     />
                   </div>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
           <div className="overflow-hidden rounded-lg border border-line bg-white shadow-soft">
             <div className="relative aspect-[3/2] bg-paper">
@@ -233,7 +258,7 @@ export default function CompanyPage() {
             ))}
           </div>
           <div className="mx-auto mt-10 flex max-w-2xl flex-wrap justify-center gap-3">
-            {["Entreprise 100 % française", "Certifié NF"].map((label) => (
+            {["Entreprise 100 % française", "NF 61439-1/2"].map((label) => (
               <span key={label} className="inline-flex items-center gap-2 rounded-full border border-electric/30 bg-electric/10 px-4 py-2 text-sm font-black uppercase text-deepblue">
                 <Image
                   src={mediaConfig.logos.mark.path}
