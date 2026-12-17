@@ -44,7 +44,7 @@ const publicInstitutions = [
 
 const partnerReferences: LogoReference[] = [
   { name: "Europ’Express", logo: "/images/logos-partenaires/europ-express.webp", logoFrameClass: "h-12" },
-  { name: "Sonepar", logo: "/images/logos-partenaires/sonepar.webp" },
+  { name: "Sonepar", logo: "/images/logos-partenaires/sonepar-complet.png", logoFrameClass: "h-14" },
   { name: "Phoenix Contact", logo: "/images/logos-partenaires/phoenix-contact.png" },
   { name: "Rexel", logo: "/images/logos-partenaires/rexel.png" },
   { name: "Schneider Electric", logo: "/images/logos-partenaires/schneider-electric.png" },
